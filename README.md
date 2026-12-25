@@ -60,7 +60,7 @@ Mac 用防睡眠、防熄屏小应用，常驻菜单栏，图标是一只咖啡�
 
 ## 安装
 
-系统要求：macOS 13 或更新版本，以及 Command Line Tools（`xcrun swiftc`、`iconutil`、`codesign`）。不需要 Xcode。
+系统要求：macOS 13 或更新版本，以及 Command Line Tools（`xcrun swiftc`、`iconutil`、`codesign`）。不需要 Xcode。目前只在 macOS 26（Apple Silicon）上实际测试过，更老的系统没有试过。
 
 ```sh
 git clone https://github.com/pipony/caffeinate-tool.git
